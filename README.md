@@ -13,7 +13,7 @@
 ## Bundle Protocol Version 7 - RFC 9171
 
 * [HDTN](https://github.com/nasa/HDTN) ⚠️ Archived - High-rate Delay Tolerant Network (HDTN) Software
-* [dtn7-rs](https://github.com/dtn7/dtn7-rs) ⭐ 119 | 🐛 15 | 🌐 Rust | 📅 2026-10-17 - Rust implementation of a DTN based on RFC9171
+* [dtn7-rs](https://github.com/dtn7/dtn7-rs) ⭐ 119 | 🐛 14 | 🌐 Rust | 📅 2026-10-17 - Rust implementation of a DTN based on RFC9171
 * [dtn7-go](https://github.com/dtn7/dtn7-go) ⭐ 34 | 🐛 2 | 🌐 Go | 📅 2026-10-25 - Delay-tolerant networking software suite
 * [DTNME](https://github.com/nasa/DTNME) ⭐ 25 | 🐛 1 | 🌐 C++ | 📅 2026-10-14 - DTN Marshal Enterprise Implementation
 * [TERRA](https://github.com/RightMesh/Terra/) ⭐ 19 | 🐛 2 | 🌐 Java | 📅 2020-03-28 - Lightweight and extensible DTN library
@@ -69,4 +69,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
